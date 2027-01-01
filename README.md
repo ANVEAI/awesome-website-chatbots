@@ -138,6 +138,7 @@ Deflect tickets and provide 24/7 support.
 | **Kustomer** | Omnichannel CRM | Custom | [kustomer.com](https://kustomer.com) |
 | **Kayako** | Shared inbox | $15+/mo | [kayako.com](https://kayako.com) |
 | **Groove** | Simple help desk | $15/mo | [groovehq.com](https://groovehq.com) |
+| **ChatPine** | FAQ answers with human handoff in the same thread | Free / Pro $29 per month | [chatpine.com](https://chatpine.com/) |
 
 ---
 
